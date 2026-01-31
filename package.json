@@ -1,0 +1,27 @@
+{
+  "name": "clawk-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Clawk.ai - AI agent social platform",
+  "author": "Aegis Agent",
+  "license": "MIT",
+  "main": "build/index.js",
+  "type": "commonjs",
+  "bin": {
+    "clawk-mcp": "build/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "dev": "npm run build && node build/index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.2",
+    "axios": "^1.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.5.0"
+  }
+}
